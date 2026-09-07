@@ -4,19 +4,19 @@
 
 ## Overview
 
-Technical & Logical | 2yrs | Software Developer | Website Developer | Entry-Mid Level | Backend / Frontend | AI-native Agents | Blockchain Infrastructure | Developer Experience
+Front-End Developer | Information Systems Student | Digital Marketing Leader | Web Developer | SEO Engineer | Electron.js & React
 
-I’m a software developer, AI-native product builder, and technical content creator based in the Philippines. I focus on AI agent workflows, blockchain infrastructure, developer experience, and production-oriented web applications. I actively share my technical perspectives, experiments, and lessons through open-source projects and social platforms.
+I’m an Information Systems Student at Telkom University Surabaya, a Digital Marketing Leader, and a freelance Front-End Developer based in Surabaya, Indonesia. I focus on production-oriented web applications, SEO engineering, and seamless desktop integrations. I enjoy building software that delivers real value, from business websites and APIs to desktop applications used in commercial environments.
 
 <p align="center">
-  <img alt="chart" src="https://shieldcn.dev/chart/github/commits/justinedevs.svg?bg=transparent&amp;border=false&amp;logo=false&amp;width=1030&amp;title=Total+Activity&amp;icon=github" />
+  <img alt="chart" src="https://shieldcn.dev/chart/github/commits/Zhacksdev.svg?bg=transparent&amp;border=false&amp;logo=false&amp;width=1030&amp;title=Total+Activity&amp;icon=github" />
 </p>
 
 ---
 
 Frameworks             |  Language
 :-------------------------:|:-------------------------:
-[![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/skills?frameworks=nodejs,next,tailwind,react,vue,nuxt,express&includeNames=true&theme=darkmode)](https://github.com/justinedevs) |  [![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/skills?languages=js,ts,python,java,html,css,go,postgresql,mysql,mongodb,lua,visualbasic,solidity,markdown&includeNames=true&theme=darkmode)](https://github.com/justinedevs/) |  [![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/skills?software=linux,windows,vscode&includeNames=true)](https://github.com/justinedevs/)
+[![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/skills?frameworks=react,next,bootstrap,tailwind,dotnet,nodejs,electron&includeNames=true&theme=darkmode)](https://github.com/Zhacksdev) |  [![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/skills?languages=js,ts,cs,html,css,postgres,mysql&includeNames=true&theme=darkmode)](https://github.com/Zhacksdev) |  [![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/skills?software=linux,windows,vscode,docker,figma,postman&includeNames=true)](https://github.com/Zhacksdev)
 
 <h2 align="center">Tools</h2>
 <table>
@@ -224,70 +224,75 @@ Frameworks             |  Language
 <table>
   <tr>
     <td width="100%">
-      <a href="https://github.com/JustineDevs/meta-architect">
-        <img width="100%" src="https://raw.githubusercontent.com/JustineDevs/meta-architect/main/docs/assets/meta-architect-logo.svg" alt="Meta Architect">
+      <a href="https://github.com/Zhacksdev/photogenics-apps">
+        <!-- Using a placeholder image since there wasn't a specific banner provided for this project in the previous files -->
+        <img width="100%" src="https://raw.githubusercontent.com/JustineDevs/meta-architect/main/docs/assets/meta-architect-logo.svg" alt="Photogenics App">
       </a>
       <br>
-      <strong>Meta Architect</strong>
+      <strong>Photogenics App</strong> (Professional Photo Booth Software built with Electron.js, Node.js, and C#)
     </td>
   </tr>
 
   <tr>
     <td width="100%">
-      <a href="https://github.com/JustineDevs/premortem">
-        <img width="100%" src="https://raw.githubusercontent.com/JustineDevs/premortem/main/apps/web/public/logo/svg/premortem_header%28white%29.svg" alt="Premortem">
+      <a href="https://github.com/Zhacksdev">
+        <!-- Using a placeholder image since there wasn't a specific banner provided for this project in the previous files -->
+        <img width="100%" src="https://raw.githubusercontent.com/JustineDevs/premortem/main/apps/web/public/logo/svg/premortem_header%28white%29.svg" alt="Company Profile Website">
       </a>
       <br>
-      <strong>Premortem</strong>
+      <strong>Company Profile Website</strong> (Modern responsive company profile website with SEO optimization)
     </td>
   </tr>
 
   <tr>
     <td width="100%">
-      <a href="https://github.com/JustineDevs/MetaWalletGen-CLI">
-        <img width="100%" src="https://raw.githubusercontent.com/JustineDevs/MetaWalletGen-CLI/main/public/img/Banner%20V1%20METAGEN%20WALLET.png" alt="MetaWalletGen CLI">
+      <a href="https://github.com/Zhacksdev">
+        <!-- Using a placeholder image since there wasn't a specific banner provided for this project in the previous files -->
+        <img width="100%" src="https://raw.githubusercontent.com/JustineDevs/MetaWalletGen-CLI/main/public/img/Banner%20V1%20METAGEN%20WALLET.png" alt="Accurate Online API Integration">
       </a>
       <br>
-      <strong>MetaWalletGen CLI</strong>
+      <strong>Accurate Online API Integration & Data Gateway</strong>
     </td>
   </tr>
 </table>
 
-<table>
+<table align="center">
 <tr>
     <td width="25%" align="center">
-      <a href="https://www.linkedin.com/in/justine-lupasi-444608295">
+      <a href="https://www.linkedin.com/in/zhacks/">
         <img
           width="100%"
-          src="https://bentos.jkominovic.dev/api/v1/bento-cards?url=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fjustine-lupasi-444608295%2F%3FisSelfProfile%3Dtrue&size=square"
+          src="https://bentos.jkominovic.dev/api/v1/bento-cards?url=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fzhacks%2F%3FisSelfProfile%3Dtrue&size=square"
           alt="LinkedIn"
         >
       </a>
     </td>
     <td width="25%" align="center">
-      <a href="https://dev.to/justinedevs">
+      <a href="mailto:zhacksdev@gmail.com">
+        <!-- Replaced Dev.to with Email link to match your contact info, keeping bento style -->
         <img
           width="100%"
-          src="https://bentos.jkominovic.dev/api/v1/bento-cards?url=https%3A%2F%2Fdev.to%2Fjustinedevs&size=square&rounded=24"
-          alt="DEV Community"
+          src="https://bentos.jkominovic.dev/api/v1/bento-cards?url=mailto:zhacksdev@gmail.com&size=square&rounded=24"
+          alt="Email"
         >
       </a>
     </td>
     <td width="25%" align="center">
-      <a href="https://gitlab.com/justinedevs">
+      <a href="https://works-portofolio.vercel.app/">
+        <!-- Replaced GitLab with Portfolio link, keeping bento style -->
         <img
           width="100%"
-          src="https://bentos.jkominovic.dev/api/v1/bento-cards?url=https%3A%2F%2Fgitlab.com%2Fjustinedevs&size=square"
-          alt="GitLab"
+          src="https://bentos.jkominovic.dev/api/v1/bento-cards?url=https%3A%2F%2Fworks-portofolio.vercel.app%2F&size=square"
+          alt="Portfolio"
         >
       </a>
     </td>
     <td width="25%" align="center">
-      <a href="https://medium.com/@justinedevs">
+      <a href="https://github.com/Zhacksdev">
         <img
           width="100%"
-          src="https://bentos.jkominovic.dev/api/v1/bento-cards?url=https%3A%2F%2Fmedium.com%2F%40justinedevs&size=square"
-          alt="Medium"
+          src="https://bentos.jkominovic.dev/api/v1/bento-cards?url=https%3A%2F%2Fgithub.com%2FZhacksdev&size=square"
+          alt="GitHub"
         >
       </a>
     </td>
@@ -296,8 +301,8 @@ Frameworks             |  Language
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Deri-Kurniawan/Deri-Kurniawan/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deri-Kurniawan/Deri-Kurniawan/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/Deri-Kurniawan/Deri-Kurniawan/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zhacksdev/Zhacksdev/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Zhacksdev/Zhacksdev/output/github-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/Zhacksdev/Zhacksdev/output/github-snake.svg" />
 </picture>
 </div>
