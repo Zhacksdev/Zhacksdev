@@ -201,7 +201,7 @@ I’m an Information Systems Student at Telkom University Surabaya, a Digital Ma
 >
       </a>
       <br>
-      <strong>Company Profile Website</strong> (Modern responsive company profile website with SEO optimization)
+      <strong>Company Profile Website</strong> (Modern responsive company profile website with CMS and SEO optimization)
     </td>
   </tr>
 
@@ -216,7 +216,7 @@ I’m an Information Systems Student at Telkom University Surabaya, a Digital Ma
 >
       </a>
       <br>
-      <strong>Accurate Online API Integration & Data Gateway</strong>
+        <strong>Company Profile Website</strong> (Modern responsive company profile website with CMS and SEO optimization)
     </td>
   </tr>
   <tr>
@@ -230,7 +230,7 @@ I’m an Information Systems Student at Telkom University Surabaya, a Digital Ma
 >
       </a>
       <br>
-      <strong>Accurate Online API Integration & Data Gateway</strong>
+      <strong>Company Profile Website</strong> (Modern responsive company profile website with CMS and SEO optimization)
     </td>
   </tr>
     <tr>
@@ -239,12 +239,12 @@ I’m an Information Systems Student at Telkom University Surabaya, a Digital Ma
         <!-- Using a placeholder image since there wasn't a specific banner provided for this project in the previous files -->
  <img
   width="100%"
-  src="https://raw.githubusercontent.com/Zhacksdev/Zhacksdev/zaid.png"
+  src="https://raw.githubusercontent.com/Zhacksdev/Zhacksdev/main/zaid.png"
   alt="Photogenics App"
 >
       </a>
       <br>
-      <strong>Accurate Online API Integration & Data Gateway</strong>
+      <strong>Zaid Assistant</strong> (AI-powered mobile app for scheduling and task management)
     </td>
   </tr>
     </tr>
@@ -254,12 +254,12 @@ I’m an Information Systems Student at Telkom University Surabaya, a Digital Ma
         <!-- Using a placeholder image since there wasn't a specific banner provided for this project in the previous files -->
  <img
   width="100%"
-  src="https://raw.githubusercontent.com/Zhacksdev/Zhacksdev/parkirek.png"
+  src="https://raw.githubusercontent.com/Zhacksdev/Zhacksdev/main/parkirek.png"
   alt="Photogenics App"
 >
       </a>
       <br>
-      <strong>Accurate Online API Integration & Data Gateway</strong>
+      <strong>Parkirek</strong> (Digital parking service for Telkom University Surabaya students)
     </td>
   </tr>
 </table>
