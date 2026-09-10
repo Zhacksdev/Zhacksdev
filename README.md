@@ -19,6 +19,8 @@ I’m an Information Systems Student at Telkom University Surabaya, a Digital Ma
 | :------: | :-----: |
 | [![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/skills?frameworks=react,next,electron,tailwind,bootstrap,vue&includeNames=true&theme=darkmode)](https://github.com/Zhacksdev) | [![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/skills?frameworks=nodejs,express,laravel,dotnet,java,python,postgres&includeNames=true&theme=darkmode)](https://github.com/Zhacksdev) |
 
+<br>
+
 <h2 align="center">Tools</h2>
 <table align="center">
   <tr>
@@ -92,13 +94,6 @@ I’m an Information Systems Student at Telkom University Surabaya, a Digital Ma
       <br>
       <strong>Hasura</strong>
     </td>
-        <td width="11.11%" align="center">
-      <a href="https://ui.shadcn.com">
-        <img width="48" height="48" src="https://thesvg.org/icons/shadcn-ui/default.svg" alt="Shadcn">
-      </a>
-      <br>
-      <strong>Shadcn</strong>
-    </td>
   </tr>
 
   <tr>
@@ -166,14 +161,16 @@ I’m an Information Systems Student at Telkom University Surabaya, a Digital Ma
       <strong>RabbitMQ</strong>
     </td>
     <td width="11.11%" align="center">
-      <a href="https://rabbitmq.com">
-        <img width="48" height="48" src="https://thesvg.org/icons/rabbitmq/default.svg" alt="RabbitMQ">
+      <a href="https://dbvear.io">
+        <img width="48" height="48" src="https://thesvg.org/icons/dbeaver/default.svg" alt="DBeaver">
       </a>
       <br>
-      <strong>RabbitMQ</strong>
+      <strong>DBeaver</strong>
     </td>
   </tr>
 </table>
+
+<br>
 
 <h2 align="center">Projects</h2>
 
@@ -213,49 +210,47 @@ I’m an Information Systems Student at Telkom University Surabaya, a Digital Ma
 </table>
 
 <table align="center">
-<tr>
-    <td width="25%" align="center">
+  <tr>
+    <td align="center">
       <a href="https://www.linkedin.com/in/zhacks/">
         <img
-          width="100%"
           src="https://bentos.jkominovic.dev/api/v1/bento-cards?url=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fzhacks%2F%3FisSelfProfile%3Dtrue&size=square"
+          width="180"
           alt="LinkedIn"
-        >
+        />
       </a>
     </td>
-    <td width="25%" align="center">
+    <td align="center">
       <a href="mailto:zhacksdev@gmail.com">
-        <!-- Replaced Dev.to with Email link to match your contact info, keeping bento style -->
         <img
-          width="100%"
-          src="https://bentos.jkominovic.dev/api/v1/bento-cards?url=mailto:zhacksdev@gmail.com&size=square&rounded=24"
+          src="https://bentos.jkominovic.dev/api/v1/bento-cards?url=mailto%3Azhacksdev%40gmail.com&size=square&rounded=24"
+          width="180"
           alt="Email"
-        >
+        />
       </a>
     </td>
-    <td width="25%" align="center">
+    <td align="center">
       <a href="https://works-portofolio.vercel.app/">
-        <!-- Replaced GitLab with Portfolio link, keeping bento style -->
         <img
-          width="100%"
           src="https://bentos.jkominovic.dev/api/v1/bento-cards?url=https%3A%2F%2Fworks-portofolio.vercel.app%2F&size=square"
+          width="180"
           alt="Portfolio"
-        >
+        />
       </a>
     </td>
-    <td width="25%" align="center">
+    <td align="center">
       <a href="https://github.com/Zhacksdev">
         <img
-          width="100%"
           src="https://bentos.jkominovic.dev/api/v1/bento-cards?url=https%3A%2F%2Fgithub.com%2FZhacksdev&size=square"
+          width="180"
           alt="GitHub"
-        >
+        />
       </a>
     </td>
   </tr>
 </table>
 
-<div align="center">
+<div align="center" width="100%">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zhacksdev/Zhacksdev/output/github-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Zhacksdev/Zhacksdev/output/github-snake.svg">
