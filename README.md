@@ -58,13 +58,6 @@ Frameworks             |  Language
       <strong>Vercel</strong>
     </td>
     <td width="11.11%" align="center">
-      <a href="https://www.namecheap.com">
-        <img width="48" height="48" src="https://thesvg.org/icons/namecheap/default.svg" alt="Namecheap">
-      </a>
-      <br>
-      <strong>Namecheap</strong>
-    </td>
-    <td width="11.11%" align="center">
       <a href="https://github.com">
         <img width="48" height="48" src="https://thesvg.org/icons/github/dark.svg" alt="GitHub">
       </a>
@@ -110,41 +103,6 @@ Frameworks             |  Language
       <strong>n8n</strong>
     </td>
     <td width="11.11%" align="center">
-      <a href="https://sentry.io">
-        <img width="48" height="48" src="https://thesvg.org/icons/sentry/default.svg" alt="Sentry">
-      </a>
-      <br>
-      <strong>Sentry</strong>
-    </td>
-    <td width="11.11%" align="center">
-      <a href="https://playwright.dev">
-        <img width="48" height="48" src="https://thesvg.org/icons/playwright/default.svg" alt="Playwright">
-      </a>
-      <br>
-      <strong>Playwright</strong>
-    </td>
-    <td width="11.11%" align="center">
-      <a href="https://posthog.com">
-        <img width="48" height="48" src="https://thesvg.org/icons/posthog/default.svg" alt="PostHog">
-      </a>
-      <br>
-      <strong>PostHog</strong>
-    </td>
-    <td width="11.11%" align="center">
-      <a href="https://www.terraform.io">
-        <img width="48" height="48" src="https://thesvg.org/icons/terraform/default.svg" alt="Terraform">
-      </a>
-      <br>
-      <strong>Terraform</strong>
-    </td>
-    <td width="11.11%" align="center">
-      <a href="https://render.com">
-        <img width="48" height="48" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWXrGw2pCHAGCyj9o9dIi-unSH6xdl1bCu-U6YG4KZDg&s=10" alt="Render">
-      </a>
-      <br>
-      <strong>Render</strong>
-    </td>
-    <td width="11.11%" align="center">
       <a href="https://www.atlassian.com/software/jira">
         <img width="48" height="48" src="https://thesvg.org/icons/jira/default.svg" alt="Jira">
       </a>
@@ -154,48 +112,6 @@ Frameworks             |  Language
   </tr>
 
   <tr>
-    <td width="11.11%" align="center">
-      <a href="https://book.getfoundry.sh">
-        <img width="48" height="48" src="https://ethereum.org/_next/image/?url=https%3A%2F%2Fs3-dcl1.ethquokkaops.io%2Fdigital-studio-img%2Ftools%2Fthumbnails%2Fe85d31a8f2db8ffb.png&w=128&q=75" alt="Foundry">
-      </a>
-      <br>
-      <strong>Foundry</strong>
-    </td>
-    <td width="11.11%" align="center">
-      <a href="https://hardhat.org">
-        <img width="48" height="48" src="https://thesvg.org/icons/hardhat/default.svg" alt="Hardhat">
-      </a>
-      <br>
-      <strong>Hardhat</strong>
-    </td>
-    <td width="11.11%" align="center">
-      <a href="https://www.openzeppelin.com">
-        <img width="48" height="48" src="https://thesvg.org/icons/openzeppelin/default.svg" alt="OpenZeppelin">
-      </a>
-      <br>
-      <strong>OpenZeppelin</strong>
-    </td>
-    <td width="11.11%" align="center">
-      <a href="https://thirdweb.com">
-        <img width="48" height="48" src="https://thesvg.org/icons/thirdweb/default.svg" alt="Thirdweb">
-      </a>
-      <br>
-      <strong>Thirdweb</strong>
-    </td>
-    <td width="11.11%" align="center">
-      <a href="https://tenderly.co">
-        <img width="48" height="48" src="https://build.avax.network/images/tenderly.png" alt="Tenderly">
-      </a>
-      <br>
-      <strong>Tenderly</strong>
-    </td>
-    <td width="11.11%" align="center">
-      <a href="https://dune.com">
-        <img width="48" height="48" src="https://res.cloudinary.com/alchemy-website/image/upload/v1694675436/dapp-store/dapp-logos/Dune%20Analytics.png" alt="Dune">
-      </a>
-      <br>
-      <strong>Dune</strong>
-    </td>
     <td width="11.11%" align="center">
       <a href="https://www.figma.com">
         <img width="48" height="48" src="https://thesvg.org/icons/figma/default.svg" alt="Figma">
@@ -209,13 +125,6 @@ Frameworks             |  Language
       </a>
       <br>
       <strong>Framer</strong>
-    </td>
-    <td width="11.11%" align="center">
-      <a href="https://opentelemetry.io">
-        <img width="48" height="48" src="https://image.pngaaa.com/583/5125583-middle.png" alt="OpenTelemetry">
-      </a>
-      <br>
-      <strong>OpenTelemetry</strong>
     </td>
   </tr>
 </table>
