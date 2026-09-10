@@ -27,7 +27,7 @@ I’m an Information Systems Student at Telkom University Surabaya, a Digital Ma
         <img width="48" height="48" src="https://thesvg.org/icons/openai/default.svg" alt="OpenAI Codex">
       </a>
       <br>
-      <strong>OpenAI Codex</strong>
+      <strong>Codex</strong>
     </td>
     <td width="11.11%" align="center">
       <a href="https://cursor.com">
@@ -42,6 +42,13 @@ I’m an Information Systems Student at Telkom University Surabaya, a Digital Ma
       </a>
       <br>
       <strong>Claude</strong>
+    </td>
+    <td width="11.11%" align="center">
+      <a href="https://kilo.ai">
+        <img width="48" height="48" src="https://thesvg.org/icons/kilo-code/default.svg" alt="Kilo">
+      </a>
+      <br>
+      <strong>Kilo</strong>
     </td>
     <td width="11.11%" align="center">
       <a href="https://www.perplexity.ai">
@@ -77,6 +84,20 @@ I’m an Information Systems Student at Telkom University Surabaya, a Digital Ma
       </a>
       <br>
       <strong>Kubernetes</strong>
+    </td>
+    <td width="11.11%" align="center">
+      <a href="https://hasura.io">
+        <img width="48" height="48" src="https://thesvg.org/icons/hasura/default.svg" alt="Hasura">
+      </a>
+      <br>
+      <strong>Hasura</strong>
+    </td>
+        <td width="11.11%" align="center">
+      <a href="https://ui.shadcn.com">
+        <img width="48" height="48" src="https://thesvg.org/icons/shadcn-ui/default.svg" alt="Shadcn">
+      </a>
+      <br>
+      <strong>Shadcn</strong>
     </td>
   </tr>
 
@@ -136,6 +157,13 @@ I’m an Information Systems Student at Telkom University Surabaya, a Digital Ma
       </a>
       <br>
       <strong>Notion</strong>
+    </td>
+    <td width="11.11%" align="center">
+      <a href="https://rabbitmq.com">
+        <img width="48" height="48" src="https://thesvg.org/icons/rabbitmq/default.svg" alt="RabbitMQ">
+      </a>
+      <br>
+      <strong>RabbitMQ</strong>
     </td>
     <td width="11.11%" align="center">
       <a href="https://rabbitmq.com">
