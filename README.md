@@ -20,7 +20,7 @@ Frameworks             |  Language
 [![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/skills?frameworks=react,next,bootstrap,tailwind,dotnet,nodejs,electron&includeNames=true&theme=darkmode)](https://github.com/Zhacksdev) |  [![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/skills?languages=js,ts,cs,html,css,postgres,mysql&includeNames=true&theme=darkmode)](https://github.com/Zhacksdev) |  [![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/skills?software=linux,windows,vscode,docker,figma,postman&includeNames=true)](https://github.com/Zhacksdev)
 
 <h2 align="center">Tools</h2>
-<table>
+<table align="center">
   <tr>
     <td width="11.11%" align="center">
       <a href="https://openai.com/codex">
