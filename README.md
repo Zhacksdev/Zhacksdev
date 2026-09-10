@@ -179,7 +179,11 @@ I’m an Information Systems Student at Telkom University Surabaya, a Digital Ma
     <td width="100%">
       <a href="https://github.com/Zhacksdev/photogenics-apps">
         <!-- Using a placeholder image since there wasn't a specific banner provided for this project in the previous files -->
-        <img width="100%" src="https://raw.githubusercontent.com/JustineDevs/meta-architect/main/docs/assets/meta-architect-logo.svg" alt="Photogenics App">
+        <img
+  width="100%"
+  src="https://raw.githubusercontent.com/Zhacksdev/Zhacksdev/main/photogenics.png"
+  alt="Photogenics App"
+>
       </a>
       <br>
       <strong>Photogenics App</strong> (Professional Photo Booth Software built with Electron.js, Node.js, and C#)
@@ -190,7 +194,11 @@ I’m an Information Systems Student at Telkom University Surabaya, a Digital Ma
     <td width="100%">
       <a href="https://github.com/Zhacksdev">
         <!-- Using a placeholder image since there wasn't a specific banner provided for this project in the previous files -->
-        <img width="100%" src="https://raw.githubusercontent.com/JustineDevs/premortem/main/apps/web/public/logo/svg/premortem_header%28white%29.svg" alt="Company Profile Website">
+    <img
+  width="100%"
+  src="https://raw.githubusercontent.com/Zhacksdev/Zhacksdev/main/fjp.png"
+  alt="Photogenics App"
+>
       </a>
       <br>
       <strong>Company Profile Website</strong> (Modern responsive company profile website with SEO optimization)
@@ -201,7 +209,54 @@ I’m an Information Systems Student at Telkom University Surabaya, a Digital Ma
     <td width="100%">
       <a href="https://github.com/Zhacksdev">
         <!-- Using a placeholder image since there wasn't a specific banner provided for this project in the previous files -->
-        <img width="100%" src="https://raw.githubusercontent.com/JustineDevs/MetaWalletGen-CLI/main/public/img/Banner%20V1%20METAGEN%20WALLET.png" alt="Accurate Online API Integration">
+ <img
+  width="100%"
+  src="https://raw.githubusercontent.com/Zhacksdev/Zhacksdev/main/pointgarment.png"
+  alt="Photogenics App"
+>
+      </a>
+      <br>
+      <strong>Accurate Online API Integration & Data Gateway</strong>
+    </td>
+  </tr>
+  <tr>
+    <td width="100%">
+      <a href="https://github.com/Zhacksdev">
+        <!-- Using a placeholder image since there wasn't a specific banner provided for this project in the previous files -->
+ <img
+  width="100%"
+  src="https://raw.githubusercontent.com/Zhacksdev/Zhacksdev/main/rija.png"
+  alt="Photogenics App"
+>
+      </a>
+      <br>
+      <strong>Accurate Online API Integration & Data Gateway</strong>
+    </td>
+  </tr>
+    <tr>
+    <td width="100%">
+      <a href="https://github.com/Zhacksdev">
+        <!-- Using a placeholder image since there wasn't a specific banner provided for this project in the previous files -->
+ <img
+  width="100%"
+  src="https://raw.githubusercontent.com/Zhacksdev/Zhacksdev/zaid.png"
+  alt="Photogenics App"
+>
+      </a>
+      <br>
+      <strong>Accurate Online API Integration & Data Gateway</strong>
+    </td>
+  </tr>
+    </tr>
+    <tr>
+    <td width="100%">
+      <a href="https://github.com/Zhacksdev">
+        <!-- Using a placeholder image since there wasn't a specific banner provided for this project in the previous files -->
+ <img
+  width="100%"
+  src="https://raw.githubusercontent.com/Zhacksdev/Zhacksdev/parkirek.png"
+  alt="Photogenics App"
+>
       </a>
       <br>
       <strong>Accurate Online API Integration & Data Gateway</strong>
