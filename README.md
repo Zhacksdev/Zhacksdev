@@ -221,18 +221,18 @@ I’m an Information Systems Student at Telkom University Surabaya, a Digital Ma
       </a>
     </td>
     <td align="center">
-      <a href="mailto:zhacksdev@gmail.com">
+      <a href="https://www.behance.net/muhammadzacky11">
         <img
-          src="https://bentos.jkominovic.dev/api/v1/bento-cards?url=mailto%3Azhacksdev%40gmail.com&size=square&rounded=24"
+          src="https://bentos.jkominovic.dev/api/v1/bento-cards?url=https%3A%2F%2Fwww.behance.net%2Fmuhammadzacky11&size=square"
           width="180"
           alt="Email"
         />
       </a>
     </td>
     <td align="center">
-      <a href="https://works-portofolio.vercel.app/">
+      <a href="https://medium.com/@zhacksdev">
         <img
-          src="https://bentos.jkominovic.dev/api/v1/bento-cards?url=https%3A%2F%2Fworks-portofolio.vercel.app%2F&size=square"
+          src="https://bentos.jkominovic.dev/api/v1/bento-cards?url=https%3A%2F%2Fmedium.com%2F%40zhacksdev&size=square"
           width="180"
           alt="Portfolio"
         />
