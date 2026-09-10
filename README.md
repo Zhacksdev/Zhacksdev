@@ -15,9 +15,9 @@ I’m an Information Systems Student at Telkom University Surabaya, a Digital Ma
 
 ---
 
-Frameworks             |  Language
-:-------------------------:|:-------------------------:
-[![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/skills?frameworks=react,next,bootstrap,tailwind,dotnet,nodejs,electron&includeNames=true&theme=darkmode)](https://github.com/Zhacksdev) |  [![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/skills?languages=js,ts,cs,html,css,postgres,mysql&includeNames=true&theme=darkmode)](https://github.com/Zhacksdev) |  [![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/skills?software=linux,windows,vscode,docker,figma,postman&includeNames=true)](https://github.com/Zhacksdev)
+| Frontend | Backend |
+| :------: | :-----: |
+| [![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/skills?frameworks=react,next,electron,tailwind,bootstrap,vue&includeNames=true&theme=darkmode)](https://github.com/Zhacksdev) | [![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/skills?frameworks=nodejs,express,laravel,dotnet,java,python,postgres&includeNames=true&theme=darkmode)](https://github.com/Zhacksdev) |
 
 <h2 align="center">Tools</h2>
 <table align="center">
@@ -109,10 +109,7 @@ Frameworks             |  Language
       <br>
       <strong>Jira</strong>
     </td>
-  </tr>
-
-  <tr>
-    <td width="11.11%" align="center">
+        <td width="11.11%" align="center">
       <a href="https://www.figma.com">
         <img width="48" height="48" src="https://thesvg.org/icons/figma/default.svg" alt="Figma">
       </a>
@@ -125,6 +122,27 @@ Frameworks             |  Language
       </a>
       <br>
       <strong>Framer</strong>
+    </td>
+    <td width="11.11%" align="center">
+      <a href="https://postman.com">
+        <img width="48" height="48" src="https://thesvg.org/icons/postman/default.svg" alt="Postman">
+      </a>
+      <br>
+      <strong>Postman</strong>
+    </td>
+    <td width="11.11%" align="center">
+      <a href="https://notion.com">
+        <img width="48" height="48" src="https://thesvg.org/icons/notion/default.svg" alt="Notion">
+      </a>
+      <br>
+      <strong>Notion</strong>
+    </td>
+    <td width="11.11%" align="center">
+      <a href="https://rabbitmq.com">
+        <img width="48" height="48" src="https://thesvg.org/icons/rabbitmq/default.svg" alt="RabbitMQ">
+      </a>
+      <br>
+      <strong>RabbitMQ</strong>
     </td>
   </tr>
 </table>
